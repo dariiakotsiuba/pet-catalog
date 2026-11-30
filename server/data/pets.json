@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Мурка",
+    "species": "кіт",
+    "ageYears": 1,
+    "photoUrl": "assets/img/cat-tabby.jpg",
+    "notes": "Грайлива молода кішка, любить ганяти м'ячик і спати на підвіконні."
+  },
+  {
+    "id": 2,
+    "name": "Барсик",
+    "species": "кіт",
+    "ageYears": 5,
+    "photoUrl": "assets/img/cat-british.jpg",
+    "notes": "Спокійний дорослий кіт британської породи, не любить галасу."
+  },
+  {
+    "id": 3,
+    "name": "Рекс",
+    "species": "собака",
+    "ageYears": 3,
+    "photoUrl": "assets/img/dog-labrador.jpg",
+    "notes": "Активний лабрадор, потребує щоденних прогулянок і ігор."
+  },
+  {
+    "id": 4,
+    "name": "Бім",
+    "species": "собака",
+    "ageYears": 0.5,
+    "photoUrl": "assets/img/dog-puppy.jpg",
+    "notes": "Цікаве цуценя, якого ще треба привчати до команд."
+  },
+  {
+    "id": 5,
+    "name": "Золотко",
+    "species": "риба",
+    "ageYears": 2,
+    "photoUrl": "assets/img/fish-goldfish.jpg",
+    "notes": "Спокійна золота рибка, яка полюбляє просторий акваріум."
+  },
+  {
+    "id": 6,
+    "name": "Кеша",
+    "species": "папуга",
+    "ageYears": 1.5,
+    "photoUrl": "assets/img/bird-budgie.jpg",
+    "notes": "Балакучий хвилястий папужка, вже вміє повторювати кілька слів."
+  },
+  {
+    "id": 7,
+    "name": "Пухнастик",
+    "species": "хом'як",
+    "ageYears": 0.8,
+    "photoUrl": "assets/img/hamster-dzungarian.jpg",
+    "notes": "Маленький джунгарський хом'як, активний уночі й любить колесо."
+  },
+  {
+    "id": 8,
+    "name": "Тортілла",
+    "species": "черепаха",
+    "ageYears": 10,
+    "photoUrl": "assets/img/turtle-redeared.jpg",
+    "notes": "Доросла червоновуха черепаха, любить гріти спинку під лампою."
+  }
+]
