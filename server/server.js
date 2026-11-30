@@ -5,6 +5,7 @@
 //   GET /api/pets/:id     - одна тварина за id або 404.
 // Крім API, сервер роздає статичні файли клієнта (index.html, CSS, JS, фото) з батьківської
 // теки проєкту - клієнт і API працюють на одному origin, тому CORS не потрібен.
+// Практична 15: заголовки безпеки (nosniff, X-Frame-Options, Referrer-Policy).
 
 const http = require("http");
 const fs = require("fs");
@@ -111,6 +112,14 @@ function handleStatic(req, res, url) {
 }
 
 const server = http.createServer((req, res) => {
+  // Практична 15: заголовки безпеки для всіх відповідей
+  //   nosniff - браузер не «вгадує» тип файлу (JSON не виконається як скрипт);
+  //   X-Frame-Options - сторінку не можна вбудувати в чужий <iframe> (clickjacking);
+  //   Referrer-Policy - адреса сторінки не передається стороннім сайтам.
+  res.setHeader("X-Content-Type-Options", "nosniff");
+  res.setHeader("X-Frame-Options", "DENY");
+  res.setHeader("Referrer-Policy", "no-referrer");
+
   const url = new URL(req.url, `http://${req.headers.host}`);
   console.log(`${req.method} ${url.pathname}${url.search}`);
 
